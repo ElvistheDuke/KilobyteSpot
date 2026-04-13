@@ -3,7 +3,10 @@
     "allow": [
       "Read(//c/Users/HP/Documents/CODING/boosta/**)",
       "Read(//c/Users/HP/Documents/CODING/**)",
-      "Bash(npx create-next-app@latest kilobytespot --typescript --tailwind --app --no-eslint --no-src-dir --import-alias \"@/*\" --yes)"
+      "Bash(npx create-next-app@latest kilobytespot --typescript --tailwind --app --no-eslint --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init --defaults --yes)",
+      "Bash(npx shadcn@latest init --defaults)"
     ]
   }
 }
