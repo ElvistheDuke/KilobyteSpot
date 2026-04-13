@@ -6,7 +6,17 @@
       "Bash(npx create-next-app@latest kilobytespot --typescript --tailwind --app --no-eslint --no-src-dir --import-alias \"@/*\" --yes)",
       "Bash(npm install:*)",
       "Bash(npx shadcn@latest init --defaults --yes)",
-      "Bash(npx shadcn@latest init --defaults)"
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add button card dialog avatar badge tabs progress tooltip dropdown-menu separator sheet skeleton --yes)",
+      "Bash(mkdir -p \"C:/Users/HP/Documents/CODING/kilobytespot/app/\\(public\\)/article/[slug]\")",
+      "Bash(mkdir -p \"C:/Users/HP/Documents/CODING/kilobytespot/app/\\(public\\)/profile/[username]\")",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"const bn = require\\('@blocknote/react'\\); console.log\\(Object.keys\\(bn\\).filter\\(k => k.toLowerCase\\(\\).includes\\('editor'\\) || k.toLowerCase\\(\\).includes\\('view'\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(npm run:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\HP\\Documents\\CODING\\kilobytespot\\app\\(public)\\tags",
+      "C:\\Users\\HP\\Documents\\CODING\\kilobytespot\\app\\admin\\posts\\[id]"
     ]
   }
 }
